@@ -1,4 +1,4 @@
-# SeemaSetu — Smart Border Management & Humanitarian Coordination System
+# SeemaKavatch — Smart Border Management & Humanitarian Coordination System
 
 ## ✅ Changes Implemented in This Version
 
